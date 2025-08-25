@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#96B85E</color>
+    <color name="saraGreen">#96B85E</color>
+    <color name="saraBrown">#8A4B2D</color>
+    <color name="saraDarkGray">#444444</color>
+    <color name="saraBlack">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="md_theme_light_primary">#96B85E</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_secondary">#96B85E</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#8A4B2D</color>
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff">
+
+    <!-- Header -->
+    <include
+        android:id="@+id/header"
+        layout="@layout/include_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"/>
+
+    <!-- Footer -->
+    <include
+        android:id="@+id/footer"
+        layout="@layout/include_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"/>
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="50dp"
+        android:padding="16dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageView
+                    android:id="@+id/logo"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/logo"
+                    android:contentDescription="@string/app_name"
+                    android:layout_marginBottom="16dp" />
+
+
+                <!-- Species Name -->
+                <EditText
+                    android:id="@+id/etSpeciesName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Species Name (Common/Scientific)"
+                    android:inputType="textPersonName"
+                    android:padding="14dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/edittext_background"/>
+
+                <!-- Category Spinner -->
+                <Spinner
+                    android:id="@+id/spinnerCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/edittext_background"/>
+
+                <!-- Sub-Category Spinner -->
+                <Spinner
+                    android:id="@+id/spinnerSubCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/edittext_background"/>
+
+                <!-- Location -->
+                <EditText
+                    android:id="@+id/etPanchayat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Panchayat Tag"
+                    android:padding="14dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/edittext_background"/>
+
+                <TextView
+                    android:id="@+id/tvGPSLocation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GPS: fetching..."
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Photo Upload -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+
+
+
+                </LinearLayout>
+
+
+
+                <!-- Notes -->
+                <EditText
+                    android:id="@+id/etNotes"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:hint="Notes: habitat info, uses, threats"
+                    android:gravity="top"
+                    android:inputType="textMultiLine"
+                    android:padding="14dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/edittext_background"/>
+
+                <!-- Submit Button -->
+                <Button
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Submit"
+                    android:backgroundTint="@color/black"
+                    android:textColor="@color/white"
+                    android:padding="12dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</RelativeLayout>

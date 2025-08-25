@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- res/drawable/splash_background.xml -->
+    <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+        <!-- Background gradient -->
+        <item>
+            <shape>
+                <gradient
+                    android:type="linear"
+                    android:startColor="#96B85E"
+                android:endColor="#8A4B2D"
+                android:angle="90"/>
+            </shape>
+        </item>
+
+        <!-- Centered logo circle plate (subtle) -->
+        <item
+            android:width="220dp"
+            android:height="220dp"
+            android:gravity="center">
+            <shape android:shape="oval">
+                <solid android:color="#14FFFFFF"/>
+            </shape>
+        </item>
+
+        <!-- Center the vector logo -->
+        <item
+            android:gravity="center">
+            <inset android:insetLeft="0dp" android:insetTop="0dp" android:insetRight="0dp" android:insetBottom="60dp">
+                <bitmap
+                    android:src="@drawable/ic_pbr_logo"
+                    android:antialias="true" />
+            </inset>
+        </item>
+    </layer-list>
+
+
+</selector>

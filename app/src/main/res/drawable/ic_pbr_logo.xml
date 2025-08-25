@@ -1,0 +1,17 @@
+<!-- res/drawable/ic_pbr_logo.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <!-- Leaf circle emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,8a56,56 0,1 1 0,112a56,56 0,1 1 0,-112z"/>
+    <path
+        android:fillColor="#96B85E"
+        android:pathData="M92,44c-20,0 -36,16 -36,36c0,6 2,12 5,17c-16,-3 -29,-17 -29,-34c0,-19 15,-34 34,-34c12,0 23,6 29,15c-1,0 -2,0 -3,0z"/>
+    <path
+        android:fillColor="#8A4B2D"
+        android:pathData="M70,92c10,-2 18,-10 20,-20c-5,3 -11,5 -17,5c-11,0 -21,-5 -27,-13c2,16 14,28 30,28z"/>
+</vector>
